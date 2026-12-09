@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:fitsSystemWindows="false">
+    <!-- AI 专用隐藏地图浏览器：先声明=在底层，被上面不透明的 web 完全遮挡，用户看不到也点不到 -->
+    <WebView android:id="@+id/mapweb"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="#FFFFFF" />
+    <WebView android:id="@+id/web"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="@color/bg"/>
+</FrameLayout>

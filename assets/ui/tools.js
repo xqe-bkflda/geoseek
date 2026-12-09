@@ -813,7 +813,7 @@ function _bd09ToMcMeters(lng, lat) {
 }
 
 // 3x3 百度卫星瓦片拼接 -> Promise<base64 JPEG>（不含 data: 前缀）
-// 依赖当前 tools.js 作用域里的 T.imgData(url, maxSide, referer) -> Promise<dataUrl>
+// 用本作用域 imgData(url, maxSide, referer) -> Promise<dataUrl>
 function baiduSatellite(lng, lat, z) {
   z = z || 17;
   var mc = _bd09ToMcMeters(lng, lat);
